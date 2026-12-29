@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Discam — Two-Factor Authentication</title>
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+</head>
+<body>
+  <main class="auth-body">
+    <form class="auth-card" id="two-factor-form" novalidate>
+      <div class="auth-header">
+        <h1 class="auth-title">Two-Factor Authentication</h1>
+        <p class="auth-subtitle">Enter the 6-digit code from your authenticator app.</p>
+      </div>
+
+      <div class="otp-group" role="group" aria-label="6-digit verification code">
+        <input class="auth-input otp-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 1" required />
+        <input class="auth-input otp-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 2" required />
+        <input class="auth-input otp-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 3" required />
+        <input class="auth-input otp-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 4" required />
+        <input class="auth-input otp-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 5" required />
+        <input class="auth-input otp-input" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 6" required />
+      </div>
+
+      <p class="error-msg" id="error-msg" aria-live="polite"></p>
+
+      <button class="btn-primary" type="submit">Verify</button>
+
+      <p class="auth-footer">
+        Didn't get a code? <button class="auth-link-btn" type="button" id="resend-btn">Resend</button>
+        · <a class="auth-link" href="index.html">Back to Sign in</a>
+      </p>
+    </form>
+  </main>
+
+  <script src="js/two-factor.js"></script>
+</body>
+</html>

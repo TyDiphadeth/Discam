@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Discam — Sign In</title>
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+</head>
+<body>
+  <main class="auth-body">
+    <form class="auth-card" id="signin-form" novalidate>
+      <div class="auth-header">
+        <h1 class="auth-title">Welcome back!</h1>
+        <p class="auth-subtitle">Sign in to continue to Discam.</p>
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="email">Email</label>
+        <input class="auth-input" type="email" id="email" name="email" placeholder="you@example.com" required />
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="password">Password</label>
+        <input class="auth-input" type="password" id="password" name="password" placeholder="••••••••" required />
+      </div>
+
+      <p class="error-msg" id="error-msg" aria-live="polite"></p>
+
+      <button class="btn-primary" type="submit">Sign In</button>
+
+      <p class="auth-footer">
+        Need an account? <a class="auth-link" href="signup.html">Sign up</a>
+      </p>
+    </form>
+  </main>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>
