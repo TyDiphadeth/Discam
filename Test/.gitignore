@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.pytest_cache/
+demo-output/
+*.key
+*.pem
+node_modules/

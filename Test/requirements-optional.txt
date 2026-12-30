@@ -1,0 +1,4 @@
+-r requirements.txt
+# Needed only for the HPKE and real-browser Web Crypto tests.
+pyhpke>=0.6,<1
+playwright>=1.51,<2
